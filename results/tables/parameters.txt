@@ -1,0 +1,5 @@
+Occupancy threshold: noise floor + 5.0 dB
+SK block size M = 16 sweeps
+Effective N (calibrated on [(4600, 5100), (6000, 8000)] MHz) = 33.76
+SK limits (3-sigma of clean channels) = 0.754 / 4.928
+Best-fitting distribution in clean channels: {'Gumbel': 85, 'Gamma': 5}
